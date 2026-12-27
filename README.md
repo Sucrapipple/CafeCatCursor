@@ -2,15 +2,22 @@
 
 <p align="center">给鼠标找一只小跟班。你忙的时候它跟着跑，你休息的时候它也打个盹。</p>
 
+> [!IMPORTANT]
+> **免责声明**  
+> 本软件仅供朋友间免费交流，不面向公众。禁止二次传播及任何形式的商业使用。  
+> **若你付费获取了本软件，说明你已上当受骗。**
+
 <p align="center">
-  <strong><a href="https://github.com/Sucrapipple/CafeCatCursor/releases/download/v0.2.0/CafeCatCursor.exe">下载 CafeCatCursor v0.2.0</a></strong>
+  <strong><a href="https://github.com/Sucrapipple/CafeCatCursor/releases/download/v0.2.1/CafeCatCursor.exe">下载 CafeCatCursor v0.2.1</a></strong>
   &nbsp; ｜ &nbsp;
   <a href="https://github.com/Sucrapipple/CafeCatCursor/releases">所有版本</a>
 </p>
 
 <p align="center">Windows 10 / 11　｜　单文件免安装　｜　默认离线</p>
 
-![小虾试戴蓝色小鱼发卡、蝴蝶结和小翅膀](https://github.com/user-attachments/assets/56edcc01-da9b-4dd1-bc92-391c81bd2420)
+![小虾试戴蓝色小鱼发卡、蝴蝶结和小翅膀](https://github.com/user-attachments/assets/0c68ddcd-a6ed-4334-91cb-181cd975c138)
+
+*本文实机截图均使用「我的外观 1」的浅色设置，搭配月白底色和「猫咪咖啡馆」三猫背景。*
 
 ## 先把猫咪接回家
 
@@ -32,7 +39,7 @@
 
 一次由一只猫值班。每只猫都有独立的造型收藏，换猫时会记住上次的打扮。
 
-![点左上角头像切换五只猫，右侧可试戴艾露呆猫的金铃流苏和随行短刀](https://github.com/user-attachments/assets/31e21c1c-b56a-437f-8695-b7e46c2851d0)
+![点左上角头像切换五只猫，右侧可试戴艾露呆猫的金铃流苏和随行短刀](https://github.com/user-attachments/assets/bd2b3225-61a3-4b38-b8d1-5f5e4faab5fe)
 
 ### 给它安排一天
 
@@ -44,7 +51,7 @@
 | 每天 14:00 | 端着蛋糕的威士忌，穿「甜点女仆」 |
 | 周末 09:00 | 从小虾和猫大侠的收藏里随机挑一套，八条放假 |
 
-![每天 14:00 自动换成端蛋糕的威士忌，造型选「甜点女仆」](https://github.com/user-attachments/assets/a1a2d578-69a2-4831-b8e3-755f884380ab)
+![每天 14:00 自动换成端蛋糕的威士忌，造型选「甜点女仆」](https://github.com/user-attachments/assets/befc079f-ea3f-47d8-9bd0-b295563e3fa9)
 
 打开设置时会暂停轮换，关闭或最小化后恢复。定时切换不会覆盖收藏。
 
@@ -56,7 +63,7 @@
 
 想看清小虾怎么迈步？在「动作与骨骼」里选「奔跑」，打开「显示骨骼」，按空格暂停，再按右方向键逐帧查看。
 
-![小虾的奔跑动作预览，用不同颜色标出脊柱、四肢、耳朵和尾巴的骨骼](https://github.com/user-attachments/assets/dd56f6cc-a492-4f64-b3c9-82dbc4c81b18)
+![小虾的奔跑动作预览，用不同颜色标出脊柱、四肢、耳朵和尾巴的骨骼](https://github.com/user-attachments/assets/dfbfd53a-a5b5-4c25-bd27-2a23db4e9399)
 
 ## 常用操作
 
@@ -75,17 +82,20 @@
 
 想比较不同档位的开销，可以点页面上方的小猫暂停预览，打开「设置窗口内也跟随」，再移动鼠标。页面会显示两路实际帧率，以及应用进程最近约 30 秒的 CPU、GPU 和内存变化。系统没有提供 GPU 读数时会显示横线。
 
-![深色模式下的显示与性能页面，展示桌宠和预览帧率以及 CPU、GPU 和内存趋势](https://github.com/user-attachments/assets/0e07a77b-e242-46e7-9305-2c192c30eced)
+![「我的外观 1」浅色模式下的显示与性能页面，展示桌宠和预览帧率以及 CPU、GPU 和内存趋势](https://github.com/user-attachments/assets/04aaddd3-1e2a-4f10-a21d-5fb7319de900)
 
 ## 设置、隐私与更新
 
 - **本机设置** 保存在 `%LOCALAPPDATA%\XiaoxiaCat\settings.ini`。开机自启默认关闭，需要时可在「应用 → 显示与性能」中开启。
 - **互动气泡** 可以只用本地短句。「在线问候（Beta）」默认关闭。启用并配置 API 后，程序会把固定的问候指令、猫咪名、时段和触发场景发给你指定的服务，不发送键入的文字或桌面截图。可设每日请求上限，服务商可能收费。
 - **更新** 时先从托盘退出旧版，再用新版 EXE 替换原文件。造型和设置会保留。程序目前未签名，可在对应的 Release 页面核对 SHA-256。
-- **分享** 时只需发送 EXE 或上方的下载链接。这个仓库只提供使用说明和 Windows 可执行文件，未公开项目源码。
 
-## 致谢
+## 角色说明与致谢
+
+**呆猫八条**的造型参考了同名表情包。这只短腿小猫有一双大眼睛，瞳孔旁带着月牙形的亮边。表情包里的公文包、蛋糕和玫瑰也做成了可以搭配的道具。角色和原表情包的相关权利归原权利人所有。
+
+**艾露呆猫**的形象参考了 CAPCOM《怪物猎人》系列。
+
+CafeCatCursor 是非官方的桌宠作品，与上述角色的原作者及权利人没有关联。
 
 鼠标跟随与骨骼动画的设计参考了 [brocketdesign / Cat Cursor](https://github.com/brocketdesign/cat-cursor)，应用内的 11 个音效也来自该项目。感谢原作者的创作。
-
-艾露呆猫的形象参考了 CAPCOM《怪物猎人》系列。本项目是非官方的桌宠作品，与原作方没有关联。
