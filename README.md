@@ -145,7 +145,7 @@ CafeCatCursor 是非官方的桌宠作品，与上述角色的原作者及权利
 | **小虾、威士忌、猫大侠、八条、艾露呆猫**<br>**蛋花猫、小鲍猫、paz猫、星流猫** | 负责可爱，偶尔制造 Bug |
 
 <details>
-<summary>🐾 小虾本人有话要说</summary>
+<summary>🐾 小虾有话说</summary>
 
 <p align="center">
   <img src="images/xiaoxia-easter-egg.png" width="416" alt="小虾看到 AI 运行了四条命令还在思考，猜它正在想怎么夸自己可爱">
