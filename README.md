@@ -19,9 +19,7 @@
 
 <p align="center">Windows 10 / 11　｜　单文件免安装　｜　默认离线</p>
 
-![小虾试戴蓝色小鱼发卡、蝴蝶结和小翅膀](https://github.com/user-attachments/assets/0c68ddcd-a6ed-4334-91cb-181cd975c138)
-
-*喜欢小虾身后的三只猫？在「窗口外观」里试试月白底色和「猫咪咖啡馆」背景。*
+![基础设置首页，小虾正玩着发条老鼠，右侧可以调节大小、跟随距离、速度和透明度](images/home.png)
 
 ## 先把猫咪接回家
 
@@ -47,7 +45,7 @@
 
 一次由一只猫值班。每只猫都有独立的造型收藏，换猫时会记住上次的打扮。
 
-![按 F2 选择蛋花猫，试戴蛋花发夹、月牙吊坠和丁香颈带](images/picker.png)
+![按 F2 打开九只猫的列表，蛋花猫没戴配饰，正并着前爪坐好](images/picker.png)
 
 ## 写字、看书和玩游戏时
 
@@ -87,7 +85,17 @@
 
 想看清小虾怎么迈步？在「动作与骨骼」里选「奔跑」，打开「显示骨骼」，按空格暂停，再按右方向键逐帧查看。
 
-![小虾的奔跑动作预览，用不同颜色标出脊柱、四肢、耳朵和尾巴的骨骼](https://github.com/user-attachments/assets/dfbfd53a-a5b5-4c25-bd27-2a23db4e9399)
+![动作与骨骼页面，小虾在奔跑中伸展开四肢，彩色骨骼标出了脊柱、四肢、耳朵和尾巴](images/studio.png)
+
+### 小虾的实机预览
+
+把光标换成小鱼，移动鼠标，小虾就追了上去。滚动滚轮，它会顺势打个滚。左右晃得太快，它还会晕乎乎地躺下。
+
+点击动图或标题，打开完整视频。
+
+| [追小鱼 · 9 秒](videos/xiaoxia-chase.mp4) | [打个滚 · 16 秒](videos/xiaoxia-roll.mp4) | [转晕了 · 13 秒](videos/xiaoxia-dizzy.mp4) |
+| :---: | :---: | :---: |
+| [![小虾追着小鱼光标跑](images/xiaoxia-chase.gif)](videos/xiaoxia-chase.mp4) | [![小虾顺着滚轮方向翻滚](images/xiaoxia-roll.gif)](videos/xiaoxia-roll.mp4) | [![小虾晃晕了，躺在原地](images/xiaoxia-dizzy.gif)](videos/xiaoxia-dizzy.mp4) |
 
 ## 常用操作
 
@@ -135,6 +143,17 @@ CafeCatCursor 是非官方的桌宠作品，与上述角色的原作者及权利
 | **Sucrapipple** | 项目发起、创意设计、角色设定、产品设计、测试与调优 |
 | **OpenAI Codex** | 程序开发、骨骼动画、渲染引擎、界面实现与性能优化 |
 | **小虾、威士忌、猫大侠、八条、艾露呆猫**<br>**蛋花猫、小鲍猫、paz猫、星流猫** | 负责可爱，偶尔制造 Bug |
+
+<details>
+<summary>🐾 小虾本人有话要说</summary>
+
+<p align="center">
+  <img src="images/xiaoxia-easter-egg.png" width="416" alt="小虾看到 AI 运行了四条命令还在思考，猜它正在想怎么夸自己可爱">
+</p>
+
+<p align="center">不用跑第 5 条命令了。小虾就是很可爱。</p>
+
+</details>
 
 <p align="center">Made with ❤️ by Sucrapipple & Codex</p>
 
